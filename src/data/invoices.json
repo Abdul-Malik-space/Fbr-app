@@ -1,0 +1,244 @@
+[
+  {
+    "userEmail": "shakeelumair9@gmail.com",
+    "id": "INV-001",
+    "customerName": "NADEEM ABDUL AZIZ",
+    "businessName": "UNIVERSAL TRADING COMPANY",
+    "customerEmail": "nadeem@universal.pk",
+    "status": "Draft",
+    "createdAt": "2026-05-04T15:22:24.000Z",
+    "fbrInvNo": "---",
+    "fbrInvDate": "---",
+    "items": [
+      {
+        "productId": "1",
+        "name": "Leather Jacket - Brown",
+        "quantity": 1,
+        "price": 104500,
+        "total": 104500
+      }
+    ],
+    "subtotal": 104500,
+    "tax": 18,
+    "taxAmount": 18810,
+    "total": 123310
+  },
+  {
+    "userEmail": "shakeelumair9@gmail.com",
+    "id": "INV-002",
+    "customerName": "MUHAMMAD FAHROZ",
+    "businessName": "CONNEXT",
+    "customerEmail": "fahroz@connext.pk",
+    "status": "Draft",
+    "createdAt": "2026-05-04T13:08:44.000Z",
+    "fbrInvNo": "---",
+    "fbrInvDate": "---",
+    "items": [
+      {
+        "productId": "2",
+        "name": "Laptop Computer",
+        "quantity": 2,
+        "price": 168000,
+        "total": 336000
+      }
+    ],
+    "subtotal": 336000,
+    "tax": 18,
+    "taxAmount": 60480,
+    "total": 396480
+  },
+  {
+    "userEmail": "shakeelumair9@gmail.com",
+    "id": "INV-003",
+    "customerName": "XYZ Limited",
+    "businessName": "---",
+    "customerEmail": "contact@xyz.com",
+    "status": "Submitted",
+    "createdAt": "2026-05-02T08:32:40.000Z",
+    "fbrInvNo": "FBR-2024-001",
+    "fbrInvDate": "2026-05-02T08:32:40.000Z",
+    "items": [
+      {
+        "productId": "3",
+        "name": "Office Chair",
+        "quantity": 5,
+        "price": 77250,
+        "total": 386250
+      }
+    ],
+    "subtotal": 386250,
+    "tax": 18,
+    "taxAmount": 69525,
+    "total": 455775
+  },
+  {
+    "docType": "SN001 - Goods at standard rate to registered buyers - Goods at Standard Rate (default)",
+    "customerId": "",
+    "customerName": "",
+    "businessName": "",
+    "salesOrigin": "SINDH",
+    "supplyDest": "",
+    "items": [
+      {
+        "productId": "",
+        "name": "",
+        "price": 0,
+        "qty": 1,
+        "rpFp": 0,
+        "discount": 0,
+        "valueExclSt": 0,
+        "stRate": 18,
+        "salesTax": 0,
+        "furtherTaxActive": false,
+        "furtherTax": 0,
+        "valueInclSt": 0
+      }
+    ],
+    "subtotal": 0,
+    "totalTax": 0,
+    "totalFurtherTax": 0,
+    "netTotal": 0,
+    "isSandbox": true,
+    "isAdvanceTaxActive": false,
+    "status": "draft",
+    "createdAt": "2026-05-05T19:23:26.886Z",
+    "id": "1778009006886",
+    "userEmail": "shakeel@gmail.com"
+  },
+  {
+    "docType": "SN001 - Goods at standard rate to registered buyers - Goods at Standard Rate (default)",
+    "customerId": "",
+    "customerName": "",
+    "businessName": "",
+    "salesOrigin": "SINDH",
+    "supplyDest": "",
+    "items": [
+      {
+        "productId": "",
+        "name": "",
+        "price": 0,
+        "qty": 1,
+        "rpFp": 0,
+        "discount": 0,
+        "valueExclSt": 0,
+        "stRate": 18,
+        "salesTax": 0,
+        "furtherTaxActive": false,
+        "furtherTax": 0,
+        "valueInclSt": 0
+      }
+    ],
+    "subtotal": 0,
+    "totalTax": 0,
+    "totalFurtherTax": 0,
+    "netTotal": 0,
+    "isSandbox": true,
+    "isAdvanceTaxActive": false,
+    "status": "draft",
+    "createdAt": "2026-05-05T19:25:28.754Z",
+    "id": "1778009128754",
+    "userEmail": "shakeel@gmail.com"
+  },
+  {
+    "docType": "SN001 - Goods at standard rate to registered buyers - Goods at Standard Rate (default)",
+    "customerId": "",
+    "customerName": "",
+    "businessName": "",
+    "salesOrigin": "SINDH",
+    "supplyDest": "",
+    "items": [
+      {
+        "productId": "",
+        "name": "",
+        "price": 0,
+        "qty": 1,
+        "rpFp": 0,
+        "discount": 0,
+        "valueExclSt": 0,
+        "stRate": 18,
+        "salesTax": 0,
+        "furtherTaxActive": false,
+        "furtherTax": 0,
+        "valueInclSt": 0
+      }
+    ],
+    "subtotal": 0,
+    "totalTax": 0,
+    "totalFurtherTax": 0,
+    "netTotal": 0,
+    "isSandbox": true,
+    "isAdvanceTaxActive": false,
+    "status": "draft",
+    "createdAt": "2026-05-05T19:27:42.341Z",
+    "id": "1778009262341",
+    "userEmail": "shakeel@gmail.com"
+  },
+  {
+    "docType": "SN001 - Goods at standard rate to registered buyers - Goods at Standard Rate (default)",
+    "customerId": "",
+    "customerName": "",
+    "businessName": "",
+    "salesOrigin": "SINDH",
+    "supplyDest": "",
+    "items": [
+      {
+        "productId": "",
+        "name": "",
+        "price": 0,
+        "qty": 1,
+        "rpFp": 0,
+        "discount": 0,
+        "valueExclSt": 0,
+        "stRate": 18,
+        "salesTax": 0,
+        "furtherTaxActive": false,
+        "furtherTax": 0,
+        "valueInclSt": 0
+      }
+    ],
+    "subtotal": 0,
+    "totalTax": 0,
+    "totalFurtherTax": 0,
+    "netTotal": 0,
+    "isSandbox": true,
+    "isAdvanceTaxActive": false,
+    "status": "submitted",
+    "createdAt": "2026-05-06T05:53:34.615Z",
+    "id": "1778046814615",
+    "userEmail": "shakeel@gmail.com"
+  },
+  {
+    "docType": "SN001 - Goods at standard rate to registered buyers - Goods at Standard Rate (default)",
+    "customerId": "",
+    "customerName": "",
+    "businessName": "",
+    "salesOrigin": "SINDH",
+    "supplyDest": "",
+    "items": [
+      {
+        "productId": "",
+        "name": "",
+        "price": 0,
+        "qty": 1,
+        "rpFp": 0,
+        "discount": 0,
+        "valueExclSt": 0,
+        "stRate": 18,
+        "salesTax": 0,
+        "furtherTaxActive": false,
+        "furtherTax": 0,
+        "valueInclSt": 0
+      }
+    ],
+    "subtotal": 0,
+    "totalTax": 0,
+    "totalFurtherTax": 0,
+    "netTotal": 0,
+    "isSandbox": true,
+    "isAdvanceTaxActive": false,
+    "status": "draft",
+    "createdAt": "2026-05-06T05:53:47.391Z",
+    "id": "1778046827391",
+    "userEmail": "shakeel@gmail.com"
+  }
+]

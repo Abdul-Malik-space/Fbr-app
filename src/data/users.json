@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "email": "shakeelumair9@gmail.com",
+    "password": "$2b$10$85K25hjjetWpkTHxoFM./ui1jE4O0IlbGXOWJDj.utkrYsKpI7QF.",
+    "role": "admin"
+  },
+  {
+    "email": "shakeel@gmail.com",
+    "password": "$2b$10$UlA3BBnTCJodBBD1XtZD0.Pah/SI7IxGbeO44e/Rok8onKgOuGSlu",
+    "role": "user",
+    "id": "1778052314530"
+  },
+  {
+    "email": "umair.452@gmail.com",
+    "password": "$2b$10$oFs37BkLjgtM7vnFlRafwujslN8OqHakfsHSyPy6x2.zNf2mX2cxS",
+    "role": "user",
+    "id": "1778052366395"
+  }
+]
